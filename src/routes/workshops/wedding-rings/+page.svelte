@@ -18,34 +18,6 @@
   // FAQ content surfaced to AI answer engines (Google AI Overviews, Perplexity,
   // ChatGPT). These Q&As are the definitive answers about the service and
   // should be kept current.
-  const weddingFaqs = [
-    {
-      question:
-        "Do we need any jewellery-making experience to make our own wedding rings?",
-      answer:
-        "No experience needed. You'll start with a silver practice ring so you can get comfortable with the tools and techniques before making the real rings in your chosen metal.",
-    },
-    {
-      question: "Which metals and ring styles can we choose?",
-      answer:
-        "You can make your rings in silver, 9ct gold, 18ct gold, or platinum. We'll talk through profile shapes (D-shape, court, flat) and widths in your pre-class consultation so the materials are ready on the day.",
-    },
-    {
-      question: "How far ahead of our wedding should we book?",
-      answer:
-        "Allow at least 3 weeks for hallmarking. If you’d like platinum casting, engraving or stone setting, allow another 2 to 3 weeks. If your class is closer to the wedding, you can take your rings home on the day and bring them back to be hallmarked afterwards.",
-    },
-    {
-      question: "We're not local. Can you help?",
-      answer:
-        "Absolutely. Kings Heath has great places to stay and eat, and we're 20 minutes from central Birmingham. We can give you recommendations for hotels, restaurants and things to do if you'd like to make a mini-break of it.",
-    },
-    {
-      question: "How do we pay?",
-      answer:
-        "We take a deposit when you book and the balance on the day. The class fee covers tuition, tools, cake and your silver practice rings. The cost of gold or platinum for your finished rings is additional and we'll give you a quote before you book.",
-    },
-  ];
 
   const facts = [
     { label: "Price", value: "from £450 per couple (not including materials)" },
@@ -73,24 +45,176 @@
     },
   ];
 
-  const faqs = [
+  const faqGroups = [
     {
-      q: "Do we need any jewellery-making experience?",
-      a: "No experience needed. You'll start with a silver practice ring so you can get comfortable with the tools and techniques before making the real rings in your chosen metal.",
+      title: "The class",
+      faqs: [
+        {
+          q: "Do we need any jewellery-making experience?",
+          a: "No experience needed. You'll each make a practice ring in silver first to get comfortable with the tools, then make your real ring in your chosen metal.",
+        },
+        {
+          q: "Is it a private class?",
+          a: "Yes. It's just the two of you and one of our jewellers, in our workshop above Enki on Kings Heath High Street, Birmingham.",
+        },
+        {
+          q: "Can we make each other's rings?",
+          a: "Yes. Lots of couples make each other's and some make their own, whatever feels right for you.",
+        },
+        {
+          q: "Can just one of us come?",
+          a: "Yes. You can come on your own to make your partner's ring or your own; get in touch and we'll talk it through.",
+        },
+        {
+          q: "Can I give the class as a gift?",
+          a: "Yes, it makes a lovely wedding present. You can buy a gift voucher, or get in touch and we'll sort out the details with you.",
+        },
+        {
+          q: "We're not local. Can you help?",
+          a: "We can give you lots of tips on where to stay and what to do in the area if you'd like to make a mini-break of it.",
+        },
+      ],
     },
     {
-      q: "Which metals and ring styles can we choose?",
-      a: "You can make your rings in silver, 9ct gold, 18ct gold, or platinum. If you'd like to fit your ring around an engagement ring we can do that and we'll talk through profile shapes (D-shape, court, flat) and widths in your pre-class consultation so the materials are ready on the day.",
+      title: "Timings",
+      faqs: [
+        {
+          q: "How long does the class take?",
+          a: "Normally 3½ hours. If your class runs over, extra time is £50 an hour, and we'll always tell you first.",
+        },
+        {
+          q: "When can we come?",
+          a: "We can arrange classes most days, daytime or evening. Tell us what suits you and we'll find a date.",
+        },
+        {
+          q: "How far ahead of our wedding should we book?",
+          a: "Have your class at least 6 weeks before the wedding, or 8 weeks for platinum, engraving or stones, so there's time to hallmark and polish your rings. Please confirm your design at least 4 weeks before the class so we can order the right metal.",
+        },
+        {
+          q: "Our wedding is sooner than that. Can we still do it?",
+          a: "Often, yes, so do ask. You can take your rings home on the day and bring them back to be hallmarked after the wedding. If we have to make special trips to make sure your rings are finished in time, there may be an extra £50 charge.",
+        },
+      ],
     },
     {
-      q: "How far ahead of our wedding should we book?",
-      a: "Allow at least 3 weeks for hallmarking. If you’d like platinum casting, engraving or stone setting, allow another 2 to 3 weeks. If your class is closer to the wedding, you can take your rings home on the day and bring them back to be hallmarked afterwards.",
+      title: "Metals and design",
+      faqs: [
+        {
+          q: "Which metals can we choose?",
+          a: "Sterling silver; 9ct, 14ct or 18ct gold in yellow, white or rose; platinum; or palladium. You can each choose a different metal.",
+        },
+        {
+          q: "How does platinum work?",
+          a: "Platinum is very hard to work by hand, so you'll make two rings in silver and choose your favourite. We make a mould of it and have it cast in platinum.",
+        },
+        {
+          q: "Which shapes and finishes can we choose?",
+          a: "Different widths and shapes, such as D-shape, court and flat court, and finishes such as polished, hammered, brushed and frosted. Some textures, like tree bark, are added before the class, so come in and see our samples.",
+        },
+        {
+          q: "Can my wedding ring fit around my engagement ring?",
+          a: "Yes. We shape the wire for a curved or wishbone ring before the class, which costs an extra £60. Please bring your engagement ring into the shop about a week before your class.",
+        },
+        {
+          q: "Can we use our own gold?",
+          a: "Often, yes. We can work old or family gold into your rings in different ways depending on the metal and design, so bring it in and we'll look at the options together.",
+        },
+        {
+          q: "How do you get the size right?",
+          a: "We measure your fingers in the shop using our ring sizers. If you can't get to us, any local jeweller can measure you and you can send us your sizes.",
+        },
+      ],
     },
     {
-      q: "We're not local. Can you help?",
-      a: "We can give you lots of tips on where to stay and what to do in the area if you'd like to make a mini-break of it.",
+      title: "Costs",
+      faqs: [
+        {
+          q: "How much does it cost?",
+          a: "The class is £450 per couple, plus the metal for your rings. Silver is £50 per ring; gold and platinum depend on your ring sizes, the width and shape, and that day's metal price, so we give you a personal estimate.",
+        },
+        {
+          q: "Roughly what will we pay in total?",
+          a: "This year, couples paid about £600–£700 for a pair in silver, £1,100–£1,550 in 9ct gold, £1,500–£2,300 in 18ct gold and £1,600–£2,300 in platinum, class included. For gold and platinum, that's usually much the same as buying plain bands on the high street, except you've made them yourselves.",
+        },
+        {
+          q: "Are there any extra costs?",
+          a: "Hallmarking is £48 per ring, plus £40 if your two rings are different metals or carats. Platinum casting has a small charge for the mould and finishing, which is included in your estimate. Engraving, stones and postage are extra if you'd like them.",
+        },
+        {
+          q: "Why can't you give an exact price straight away?",
+          a: "Gold and platinum prices change every day, and the amount of metal depends on your finger size and the ring you choose. Once we've measured you we'll send a personal estimate, and if metal prices move by more than 10% before we buy your metal, we'll call you first.",
+        },
+      ],
+    },
+    {
+      title: "Booking and payment",
+      faqs: [
+        {
+          q: "How do we book?",
+          a: "Come into the shop to be measured, and we'll send your estimate. When you're happy, we agree a date and you pay the £450 class fee, which secures your date.",
+        },
+        {
+          q: "When do we pay the rest?",
+          a: "Half the materials cost is due 4 weeks before your class, and the rest when you collect your rings.",
+        },
+        {
+          q: "What if we need to change the date or cancel?",
+          a: "You can move your class once, free of charge, with at least 4 weeks' notice; with less notice we'll try to help, but we may not be able to if staff cover is already arranged. If you cancel, the £450 class fee isn't refundable, and anything you've paid towards materials is refunded minus costs we can't recover, as cut metal can only be sold back as scrap. If we have to cancel, you can choose another date or a full refund. Full details are in our terms and conditions.",
+        },
+      ],
+    },
+    {
+      title: "On the day",
+      faqs: [
+        {
+          q: "What happens during the class?",
+          a: "You'll each make a practice ring in silver first, to get a feel for the tools, then make your real ring. Your jeweller guides you through sawing, soldering, shaping and finishing. Your rings will look professional, but may show small signs of being handmade.",
+        },
+        {
+          q: "Is the workshop accessible?",
+          a: "Our workshop is up two flights of stairs. If stairs are difficult for either of you, we can set the whole class up downstairs in the shop, outside opening hours. Just let us know when you book, and tell us about anything else that would make the day easier.",
+        },
+        {
+          q: "What should we wear or bring?",
+          a: "Just yourselves! Wear comfy clothes, tie long hair back and avoid loose sleeves.",
+        },
+        {
+          q: "Will there be refreshments?",
+          a: "Yes: tea, coffee and cake from the Early Bird Bakery next door. Tell us about any dietary needs a week before.",
+        },
+        {
+          q: "Will there be photos?",
+          a: "We take photos while you work and send them to you afterwards.",
+        },
+      ],
+    },
+    {
+      title: "After the class",
+      faqs: [
+        {
+          q: "What is hallmarking?",
+          a: "A hallmark is the official stamp that proves what your ring is made of. Your rings go to the Birmingham Assay Office to be tested and stamped, then come back to us for a final polish. UK law requires gold and platinum rings to be hallmarked, and we hallmark every ring we make.",
+        },
+        { q: "How long does hallmarking take?", a: "Usually around 3 weeks." },
+        {
+          q: "When can we collect our rings?",
+          a: "We'll email you when they're back from hallmarking and polished. You can collect them from the shop any day, 10am–5pm, once the rest of the materials cost is paid. We can also post them by insured Royal Mail Special Delivery, at cost.",
+        },
+        {
+          q: "What if a ring doesn't fit later?",
+          a: "Every ring made in our workshop gets one free resize within 6 months of your class.",
+        },
+        {
+          q: "What if something goes wrong with a ring?",
+          a: "If a ring breaks within a year of your class, we'll repair it free of charge, as long as it isn't from accidental damage or normal wear and tear. Please mention any concerns before you leave the workshop on the day.",
+        },
+      ],
     },
   ];
+
+  const weddingFaqs = faqGroups
+    .flatMap((group) => group.faqs)
+    .map(({ q, a }) => ({ question: q, answer: a }));
 
   const gallery = $derived([
     {
@@ -196,10 +320,17 @@
   <section class="section" aria-labelledby="faq-title">
     <h2 class="section-title" id="faq-title">Questions</h2>
     <div class="faq">
-      {#each faqs as faq (faq.q)}
-        <details>
-          <summary>{faq.q}</summary>
-          <p>{faq.a}</p>
+      {#each faqGroups as group (group.title)}
+        <details class="faq-group">
+          <summary>{group.title}</summary>
+          <div class="faq-group-inner">
+            {#each group.faqs as faq (faq.q)}
+              <details>
+                <summary>{faq.q}</summary>
+                <p>{faq.a}</p>
+              </details>
+            {/each}
+          </div>
         </details>
       {/each}
     </div>
@@ -263,6 +394,22 @@
 
   .hero-photo {
     aspect-ratio: 5 / 4;
+  }
+
+  .faq-group > summary {
+    font-size: 1.35rem;
+    font-weight: 700;
+    padding: 0.9rem 0;
+  }
+
+  .faq-group-inner {
+    padding-left: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  .faq-group-inner summary {
+    font-size: 1rem;
+    font-weight: 400;
   }
 
   @media (min-width: 600px) {
