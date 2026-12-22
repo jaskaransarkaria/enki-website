@@ -22,12 +22,16 @@
 </svelte:head>
 
 <div>
-  <a href="https://app.loyalty.dog/l/ywUwKafuu" target="_blank" rel="noreferrer"
-    ><img
+  <a
+    href="https://app.loyalty.dog/l/ywUwKafuu"
+    target="_blank"
+    rel="noreferrer"
+  >
+    <img
       src={loyalty}
       alt="join our loyalty scheme, colourful blue and orange circle"
-    /></a
-  >
+    />
+  </a>
   <a
     href="https://www.instagram.com/enkionline/?hl=en"
     target="_blank"

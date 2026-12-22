@@ -328,9 +328,9 @@
       {/each}
     </div>
     <p class="center reviews-link">
-      <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noreferrer"
-        >Read all our Google reviews</a
-      >
+      <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noreferrer">
+        Read all our Google reviews
+      </a>
     </p>
   </section>
 

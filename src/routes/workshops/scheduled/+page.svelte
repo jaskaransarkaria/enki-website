@@ -121,13 +121,17 @@
       <p>
         <a
           href="https://www.tickettailor.com/all-tickets-calendar/enki/?ref=website_widget&show_sort=true"
-          target="_blank">Click here to buy tickets</a
-        ><br /><small
-          ><a
-            href="https://www.tickettailor.com?rf=wdg_113333"
-            class="tt-widget-powered">Sell tickets online with Ticket Tailor</a
-          ></small
+          target="_blank"
         >
+          Click here to buy tickets
+        </a><br /><small>
+          <a
+            href="https://www.tickettailor.com?rf=wdg_113333"
+            class="tt-widget-powered"
+          >
+            Sell tickets online with Ticket Tailor
+          </a>
+        </small>
       </p>
     </div>
     {#if widgetLoaded}
@@ -149,13 +153,17 @@
     <p>
       <a
         href="https://www.tickettailor.com/all-tickets/enki/?ref=website_widget&show_sort=true&show_event_filter=false"
-        target="_blank">Click here to buy tickets</a
-      ><br /><small
-        ><a
-          href="https://www.tickettailor.com?rf=wdg_113333"
-          class="tt-widget-powered">Sell tickets online with Ticket Tailor</a
-        ></small
+        target="_blank"
       >
+        Click here to buy tickets
+      </a><br /><small>
+        <a
+          href="https://www.tickettailor.com?rf=wdg_113333"
+          class="tt-widget-powered"
+        >
+          Sell tickets online with Ticket Tailor
+        </a>
+      </small>
     </p>
   </div>
   {#if widgetListLoaded}

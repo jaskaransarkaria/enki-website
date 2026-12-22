@@ -228,8 +228,10 @@
             stroke-width="2.5px"
             dy=".5em"
             font-size="4em"
-            font-family="Caviar Dreams">{basketNumber}</text
+            font-family="Caviar Dreams"
           >
+            {basketNumber}
+          </text>
         </g>
       </svg>
     </div>

@@ -97,14 +97,18 @@
                 <label class="select-wrap" for="wrap">
                   Fancy gift wrap <a
                     data-sveltekit-preload-data
-                    href="/shop/category/32TE2EITCQ6KE4HQ34ORK6V5">here</a
+                    href="/shop/category/32TE2EITCQ6KE4HQ34ORK6V5"
                   >
+                    here
+                  </a>
                   {#if isXmas}
                     & christmas wrap
                     <a
                       data-sveltekit-preload-data
-                      href="/shop/category/KYUFP3I2BUEWSTMDUPSHQQJF">here</a
+                      href="/shop/category/KYUFP3I2BUEWSTMDUPSHQQJF"
                     >
+                      here
+                    </a>
                   {/if}
                   <hr />
                   <select
@@ -116,13 +120,13 @@
                     bind:value={obj.giftWrapToUse}
                   >
                     {#if selectedGiftWrap.length === 0}
-                      <option value="Standard brown paper" selected
-                        >Standard brown paper</option
-                      >
+                      <option value="Standard brown paper" selected>
+                        Standard brown paper
+                      </option>
                     {:else}
-                      <option value="Standard brown paper" selected
-                        >Standard brown paper</option
-                      >
+                      <option value="Standard brown paper" selected>
+                        Standard brown paper
+                      </option>
                       {#each selectedGiftWrap as { name, id } (id)}
                         <option value={name}>{name}</option>
                       {/each}
@@ -141,8 +145,8 @@
               </h4>
               {#if obj?.categoryId !== "32TE2EITCQ6KE4HQ34ORK6V5"}
                 <div class="gift-wrapping">
-                  <label for="gift-wrap"
-                    >Free Gift Wrapping
+                  <label for="gift-wrap">
+                    Free Gift Wrapping
                     <input
                       data-testid={`add-gift-wrap-${i}`}
                       type="checkbox"
