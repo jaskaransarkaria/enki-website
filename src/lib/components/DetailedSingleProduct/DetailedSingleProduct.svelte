@@ -66,9 +66,9 @@
           bind:value={selectedProductVariation}
         >
           {#each product.item_data.variations as v}
-            <option value={v}
-              >{product.item_data.name} -- {v.item_variation_data.name}</option
-            >
+            <option value={v}>
+              {product.item_data.name} -- {v.item_variation_data.name}
+            </option>
           {/each}
         </select>
       {/if}
@@ -144,9 +144,9 @@
           bind:value={selectedProductVariation}
         >
           {#each product.item_data.variations as v}
-            <option value={v}
-              >{product.item_data.name} -- {v.item_variation_data.name}</option
-            >
+            <option value={v}>
+              {product.item_data.name} -- {v.item_variation_data.name}
+            </option>
           {/each}
         </select>
         <br />

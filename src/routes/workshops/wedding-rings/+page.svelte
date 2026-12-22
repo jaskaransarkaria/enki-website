@@ -290,8 +290,10 @@
           class="btn btn-outline"
           href={GIFT_VOUCHER_URL}
           target="_blank"
-          rel="noreferrer">Give it as a voucher</a
+          rel="noreferrer"
         >
+          Give it as a voucher
+        </a>
       </div>
     </div>
   </section>
@@ -368,9 +370,9 @@
         </select>
       </div>
       <div class="field field-full">
-        <label for="wr-notes"
-          >Anything else? Dates that suit you, ring ideas, questions</label
-        >
+        <label for="wr-notes">
+          Anything else? Dates that suit you, ring ideas, questions
+        </label>
         <textarea id="wr-notes" name="notes"></textarea>
       </div>
       <div class="field field-full">

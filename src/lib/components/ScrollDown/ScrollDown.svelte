@@ -8,8 +8,10 @@
       window.scroll({
         top: 750,
         behavior: "smooth",
-      })}><span></span>scroll</button
+      })}
   >
+    <span></span>scroll
+  </button>
 </section>
 
 <style>

@@ -121,9 +121,9 @@
       <p>
         Ellis joined us in 2022 on a part time basis, and works as a graphic
         artist and designer in the city too. You can find their work at
-        <a href="https://www.instagram.com/ellismilesdesigner/" rel="_blank"
-          >@ellismilesdesigner</a
-        > on Instagram, and they work at Enki on Sundays, Mondays and Tuesdays!
+        <a href="https://www.instagram.com/ellismilesdesigner/" rel="_blank">
+          @ellismilesdesigner
+        </a> on Instagram, and they work at Enki on Sundays, Mondays and Tuesdays!
       </p>
     </div>
   </div>

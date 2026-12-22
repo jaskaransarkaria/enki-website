@@ -168,9 +168,9 @@
     </thead>
     <tbody>
       <tr>
-        <td
-          >Within 14 days of booking, and the class is more than 14 days away</td
-        >
+        <td>
+          Within 14 days of booking, and the class is more than 14 days away
+        </td>
         <td>Move to another date, or a full refund</td>
       </tr>
       <tr>
@@ -505,9 +505,9 @@
         <td>Carrying out our contract with you</td>
       </tr>
       <tr>
-        <td
-          >Order, booking and repair details, including photos of your jewellery</td
-        >
+        <td>
+          Order, booking and repair details, including photos of your jewellery
+        </td>
         <td>To do the work, price it and keep a record</td>
         <td>Contract</td>
       </tr>
@@ -612,9 +612,9 @@
     rely on your consent, you can withdraw it at any time. Email us and we'll
     reply within a month. If you're unhappy with how we've handled your
     information, you can complain to the
-    <a href="https://ico.org.uk/make-a-complaint/"
-      >Information Commissioner's Office</a
-    >.
+    <a href="https://ico.org.uk/make-a-complaint/">
+      Information Commissioner's Office
+    </a>.
   </p>
 
   <h3>Security</h3>

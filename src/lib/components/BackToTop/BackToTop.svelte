@@ -31,9 +31,9 @@
 
 <svelte:window onscroll={handleOnScroll} />
 
-<button class="back-to-top" onclick={goTop} class:hidden
-  ><img src={backToTopImg} alt="back to the top button" /></button
->
+<button class="back-to-top" onclick={goTop} class:hidden>
+  <img src={backToTopImg} alt="back to the top button" />
+</button>
 
 <style>
   .back-to-top {

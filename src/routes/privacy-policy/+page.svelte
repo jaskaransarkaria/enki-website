@@ -295,8 +295,10 @@
     <br />
     This privacy policy was created using a document from Rocket Lawyer (<a
       href="https://www.rocketlawyer.com/gb/en"
-      rel="external">https://www.rocketlawyer.com/gb/en</a
-    >). This privacy policy was created on 19 April 2022.
+      rel="external"
+    >
+      https://www.rocketlawyer.com/gb/en
+    </a>). This privacy policy was created on 19 April 2022.
   </p>
 </div>
 

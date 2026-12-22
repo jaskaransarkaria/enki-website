@@ -84,11 +84,14 @@
               x="377.113"
               y="116.038"
               transform="scale(1.01194 .9882)"
-              ><tspan x="377.113" y="116.038">PRIVATE WEDDING</tspan><tspan
-                x="377.113"
-                y="124.231">RING WORKSHOPS</tspan
-              ></text
             >
+              <tspan x="377.113" y="116.038">PRIVATE WEDDING</tspan><tspan
+                x="377.113"
+                y="124.231"
+              >
+                RING WORKSHOPS
+              </tspan>
+            </text>
           </g>
         </g>
       </g>
@@ -151,11 +154,14 @@
               x="377.113"
               y="116.038"
               transform="scale(1.01194 .9882)"
-              ><tspan x="377.113" y="116.038">PRIVATE WEDDING</tspan><tspan
-                x="377.113"
-                y="124.231">RING WORKSHOPS</tspan
-              ></text
             >
+              <tspan x="377.113" y="116.038">PRIVATE WEDDING</tspan><tspan
+                x="377.113"
+                y="124.231"
+              >
+                RING WORKSHOPS
+              </tspan>
+            </text>
           </g>
         </g>
       </g>

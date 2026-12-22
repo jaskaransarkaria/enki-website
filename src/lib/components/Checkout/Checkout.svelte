@@ -32,8 +32,9 @@
   id="checkout-button"
   class="goto-checkout"
   onclick={async () => await handleClick(stripePromise, $basket)}
-  >Checkout</button
 >
+  Checkout
+</button>
 
 <style>
   .goto-checkout {

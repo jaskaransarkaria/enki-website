@@ -72,11 +72,14 @@
         x="209.094"
         y="171.477"
         transform="scale(1.01194 .9882)"
-        ><tspan x="209.094" y="171.477">SCHEDULED</tspan><tspan
-          x="209.094"
-          y="179.67">WORKSHOPS</tspan
-        ></text
       >
+        <tspan x="209.094" y="171.477">SCHEDULED</tspan><tspan
+          x="209.094"
+          y="179.67"
+        >
+          WORKSHOPS
+        </tspan>
+      </text>
       <path
         style="fill:none;stroke:none;stroke-width:.264583"
         transform="scale(-1)"
@@ -162,11 +165,14 @@
         x="209.094"
         y="171.477"
         transform="scale(1.01194 .9882)"
-        ><tspan x="209.094" y="171.477">SCHEDULED</tspan><tspan
-          x="209.094"
-          y="179.67">WORKSHOPS</tspan
-        ></text
       >
+        <tspan x="209.094" y="171.477">SCHEDULED</tspan><tspan
+          x="209.094"
+          y="179.67"
+        >
+          WORKSHOPS
+        </tspan>
+      </text>
       <path
         style="fill:none;stroke:none;stroke-width:.264583"
         transform="scale(-1)"

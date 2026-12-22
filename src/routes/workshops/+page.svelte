@@ -112,8 +112,10 @@
         class="btn btn-outline"
         href={GIFT_VOUCHER_URL}
         target="_blank"
-        rel="noreferrer">Buy a gift voucher</a
+        rel="noreferrer"
       >
+        Buy a gift voucher
+      </a>
     </div>
   </header>
 
@@ -127,9 +129,13 @@
           </div>
           <h2>{offer.title}</h2>
           <p>{offer.text}</p>
-          <a class="btn offer-cta" data-sveltekit-preload-data href={offer.href}
-            >{offer.cta}</a
+          <a
+            class="btn offer-cta"
+            data-sveltekit-preload-data
+            href={offer.href}
           >
+            {offer.cta}
+          </a>
         </div>
       </article>
     {/each}
@@ -147,8 +153,10 @@
             <a
               href="https://www.tickettailor.com/all-tickets/enki/?ref=website_widget&show_sort=true&show_event_filter=false"
               target="_blank"
-              rel="noreferrer">See upcoming classes and book tickets</a
+              rel="noreferrer"
             >
+              See upcoming classes and book tickets
+            </a>
           </p>
         </div>
         {#if widgetLoaded}
@@ -181,8 +189,9 @@
         Treat your team to a jewellery or craft workshop in our Kings Heath
         studio. We can host groups on weekdays as well as weekends.
       </p>
-      <a class="btn btn-outline" href="/workshops/craft#plan">Plan a team day</a
-      >
+      <a class="btn btn-outline" href="/workshops/craft#plan">
+        Plan a team day
+      </a>
     </div>
   </section>
 

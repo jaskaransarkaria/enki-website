@@ -111,30 +111,34 @@
     <div class="sort-container">
       <select role="combobox" name="products" id="products" bind:value={sortBy}>
         {#if sorted}
-          <option selected={sortBy === "relevant"} value="relevant"
-            >relevant</option
-          >
+          <option selected={sortBy === "relevant"} value="relevant">
+            relevant
+          </option>
         {/if}
-        <option selected={sortBy === "alphabetically"} value="alphabetically"
-          >A - Z</option
-        >
-        <option selected={sortBy === "price-high-low"} value="price-high-low"
-          >price (high to low)</option
-        >
-        <option selected={sortBy === "price-low-high"} value="price-low-high"
-          >price (low to high)</option
-        >
-        <option selected={sortBy === "in-stock"} value="in-stock"
-          >in stock</option
-        >
+        <option selected={sortBy === "alphabetically"} value="alphabetically">
+          A - Z
+        </option>
+        <option selected={sortBy === "price-high-low"} value="price-high-low">
+          price (high to low)
+        </option>
+        <option selected={sortBy === "price-low-high"} value="price-low-high">
+          price (low to high)
+        </option>
+        <option selected={sortBy === "in-stock"} value="in-stock">
+          in stock
+        </option>
         <option
           selected={sortBy === "include-out-of-stock"}
-          value="include-out-of-stock">all</option
+          value="include-out-of-stock"
         >
+          all
+        </option>
         <option
           selected={sortBy === "newest-to-oldest"}
-          value="newest-to-oldest">new</option
+          value="newest-to-oldest"
         >
+          new
+        </option>
       </select>
     </div>
     {#key sortBy}
